@@ -1,0 +1,18 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Conversation logs
+chat_logs/
+test_chat_logs/
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Editor/IDE settings
+.vscode/
+.idea/
